@@ -1,0 +1,21 @@
+# Build output and caches
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Settings specific to your computer
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing keys: never upload these
+*.jks
+*.keystore
+keystore.properties
